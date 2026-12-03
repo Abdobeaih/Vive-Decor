@@ -3,27 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Viva Decor: interior, outdoor, lighting and office design for homes and workspaces." />
     <title>Viva decor</title>
     <!-- logo -->
      <link rel="shortcut icon" href="./Images/icon.png" type="image/x-icon">
     <!-- font import  -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preload" href="./fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <!-- style sheet -->
+    <link rel="stylesheet" href="tailwind.css" />
     <link rel="stylesheet" href="style.css" />
-    <!-- custom tailwind themes  -->
-    <style type="text/tailwindcss">
-      @theme {
-        --color-dark: #1f1f1f;
-        --color-gray: #545454;
-      }
-    </style>
-    <!-- tailwind import -->
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
   <body>
     <!-- header -->
@@ -61,7 +49,7 @@
         </svg>
       </div>
       <nav class="flex justify-center relative">
-        <button id="icon">
+        <button id="icon" type="button" aria-label="Toggle navigation menu">
           <svg
             class="fill-dark md:hidden block"
             xmlns="http://www.w3.org/2000/svg"
@@ -132,7 +120,7 @@
           </div>
           <div class="fadeInRight image sm:col-span-4 min-w-[200px]">
             <img
-              src="./Images/home-1jpg.jpg"
+              src="./Images/home-1jpg.jpg" width="1000" height="1000"
               class="w-full h-[400px] object-contain rounded"
               alt="home"
             />
@@ -168,7 +156,7 @@
               class="square z-1 lg:size-30 md:size-24 size-20 border-2 absolute top-0 xl:left-24 lg:left-16 md:left-10 left-12"
             ></div>
             <img
-              src="./Images/home-2.jpg"
+              src="./Images/home-2.jpg" width="1400" height="980"
               class="z-2 col-start-3 col-end-8 h-auto w-full max-w-sm sm:max-w-lg lg:max-w-full object-cover shadow-lg"
               alt="home"
             />
@@ -344,7 +332,7 @@
               class="image md:w-[clamp(300px,40dvw,600px)] w-[clamp(280px,80dvw,600px)] mx-auto"
             >
               <img
-                src="./Images/feat-1.png"
+                src="./Images/feat-1.png" width="711" height="711" loading="lazy"
                 class="w-full object-cover  "
                 alt="feature"
               />
@@ -626,7 +614,7 @@
               class="image md:w-[clamp(300px,40dvw,600px)] w-[clamp(280px,80dvw,600px)] mx-auto"
             >
               <img
-                src="./Images/feat-2.png"
+                src="./Images/feat-2.png" width="698" height="851" loading="lazy"
                 class="w-full object-cover"
                 alt="feature"
               />
@@ -644,7 +632,7 @@
                 class="image md:w-[clamp(300px,40dvw,600px)] md:block hidden mx-auto"
               >
                 <img
-                  src="./Images/contact.jpg"
+                  src="./Images/contact.jpg" width="1200" height="800" loading="lazy"
                   class="w-full object-cover"
                   alt="feature"
                 />
@@ -717,16 +705,16 @@
             <div class="avatar flex gap-5">
               <div class="image size-12">
                 <img
-                  src="./Images/avatar-2.png"
+                  src="./Images/avatar-2.png" width="160" height="107" loading="lazy"
                   class="size-12 object-cover rounded-full"
-                  alt="..."
+                  alt="Client portrait"
                 />
               </div>
               <div class="info">
                 <h3 class="name md:text-xl text-lg font-medium text-white">
                   sophie carter
                 </h3>
-                <p class="md:text-[16px] text-sm font-medium text-gray">
+                <p class="md:text-[16px] text-sm font-medium text-gray-300">
                   new York,USA
                 </p>
               </div>
@@ -755,16 +743,16 @@
             <div class="avatar flex gap-5">
               <div class="image size-12">
                 <img
-                  src="./Images/avatar-1.jpg"
+                  src="./Images/avatar-1.jpg" width="160" height="107" loading="lazy"
                   class="size-12 object-cover rounded-full"
-                  alt="..."
+                  alt="Client portrait"
                 />
               </div>
               <div class="info">
                 <h3 class="name md:text-xl text-lg font-medium text-white">
                   James Bennett
                 </h3>
-                <p class="md:text-[16px] text-sm font-medium text-gray">
+                <p class="md:text-[16px] text-sm font-medium text-gray-300">
                   Toronto, Canada
                 </p>
               </div>
@@ -860,8 +848,7 @@
           <p class="md:text-lg text-sm text-gray-400" >VivaDecor your premier destination for luxury and modern interior design</p>
           <ul class="social flex gap-5 ">
             <li class="">
-              <a href="" class=""
-                ><svg
+              <a href="#" aria-label="Social media link 1" class=""><svg
                   width="36"
                   height="36"
                   viewBox="0 0 36 36"
@@ -880,8 +867,7 @@
               </a>
             </li>
             <li class="">
-              <a href="" class=""
-                ><svg
+              <a href="#" aria-label="Social media link 2" class=""><svg
                   width="36"
                   height="36"
                   viewBox="0 0 36 36"
@@ -900,8 +886,7 @@
               </a>
             </li>
             <li class="">
-              <a href="" class=""
-                ><svg
+              <a href="#" aria-label="Social media link 3" class=""><svg
                   width="36"
                   height="36"
                   viewBox="0 0 36 36"
@@ -944,7 +929,7 @@
               </a>
             </li>
             <li class="">
-              <a href="" class="">
+              <a href="#" aria-label="Social media link 4" class="">
                 <svg
                   width="36"
                   height="36"
